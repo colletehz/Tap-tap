@@ -1,0 +1,86 @@
+/* Reset dasar */
+body{
+  margin:0;
+  padding:0;
+  font-family: Arial, sans-serif;
+  max-width:500px;
+  margin:auto;
+  text-align:center;
+  background:#f4f4f4;
+}
+
+/* Menu */
+#menu{
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  justify-content:center;
+  height:90vh;
+  background:linear-gradient(135deg,#FFB347,#FFCC33);
+  color:#333;
+  font-weight:bold;
+}
+
+#menu h2{
+  font-size:36px;
+  margin-bottom:30px;
+  text-shadow:1px 1px 2px #fff;
+}
+
+/* Tombol start */
+.start-btn{
+  padding:18px 45px;
+  font-size:22px;
+  border:none;
+  border-radius:10px;
+  background:#FF5733;
+  color:white;
+  cursor:pointer;
+  transition:0.2s;
+}
+
+.start-btn:hover{
+  background:#FF6F50;
+  transform:scale(1.05);
+}
+
+.start-btn:active{
+  transform:scale(0.95);
+}
+
+#highScoreText{
+  font-size:22px;
+  margin-top:20px;
+}
+
+/* Area Game */
+#gameArea{
+  width:100%;        /* diperbaiki dari 100vw */
+  height:90vh;
+  border:3px solid #444;
+  position:relative;
+  overflow:hidden;
+  background:white;
+  margin:auto;
+  box-sizing:border-box;
+}
+
+/* Karakter */
+.character{
+  width:70px;
+  position:absolute;
+  cursor:pointer;
+  transition:transform 0.1s;
+}
+
+.character:active{
+  transform:scale(0.9);
+}
+
+/* Score & Timer */
+#score,
+#timer{
+  font-size:24px;
+  margin:10px;
+  font-weight:bold;
+}
